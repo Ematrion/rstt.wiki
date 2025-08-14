@@ -94,43 +94,36 @@ rerank() a Consensus ranking is a powerful feature of the package and allows to 
 
 **Standard Behaviour for Competition seedings**
 
+```python
 gt = BTRanking(...)
-
 gt.rerank(...) # 'corrupted state'
-
 gt.update() # 'store state' to how it was before the rerank() call
-
+```
 
 **Case 2: Standard Behaviour for time varying strength player**
 
+```python
 pop = PlayerTVS(...) # PlayerTVS is an abstract parent class
-
 gt = BTRanking(...)
-
 for p in p:
-
   p.update_level() # potentially gt 'corrupted state'
-
 gt.update() # 'restore state' to reflect the new levels
+```
 
 
 **Case 3: seeding with time varying strength**
 
+```python
 pop = PlayerTVS(...) # PlayerTVS is an abstract parent class
-
 gt = BTRanking(...)
-
 gt.rerank(...) # 'corrupted stats' for seedings
-
 ...
-
 for p in p:
-
   p.update_level() # potentially gt 'corrupted state'
-
 ...
-
 gt.update() # 'restore state' to reflect the new levels
+```
+
 
 
 After the update, one could expect that the ranking is still 'rerank' based on the previoulsy passed permutation, but applied on the new levels. This is not the case.
@@ -139,3 +132,4 @@ This user expectation can arise because for any non-consensual ranking, rerank h
 
 There is no technical difficulties in fixing the issues, and many different valid approach for it. What is challenging is understanding the user needs and expectation. Basically, I am waiting for the community complains to build a solution with a intuitive syntax
 addressing their needs.
+
