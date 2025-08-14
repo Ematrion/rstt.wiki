@@ -92,12 +92,12 @@ This is annoying for live matchmaking in video games. However, in this context t
 
 rerank() a Consensus ranking is a powerful feature of the package and allows to precisely define the matching of player based on the model when used as a competition seeding. Yet this feature 'breaks' the purpose of a consensus ranking - rate the player based on the simulation model. 
 
-** Usage 1: Standard Behaviour for Competition seedings**
+**Usage 1: Standard Behaviour for Competition seedings**
 gt = BTRanking(...)
 gt.rerank(...) # 'corrupted state'
 gt.update() # 'store state' to how it was before the rerank() call
 
-** Case 2: Standard Behaviour for time varying strength player**
+**Case 2: Standard Behaviour for time varying strength player**
 pop = PlayerTVS(...) # PlayerTVS is an abstract parent class
 gt = BTRanking(...)
 for p in p:
@@ -105,7 +105,7 @@ for p in p:
 gt.update() # 'restore state' to reflect the new levels
 
 
-** Case 3: seeding with time varying strength**
+**Case 3: seeding with time varying strength**
 pop = PlayerTVS(...) # PlayerTVS is an abstract parent class
 gt = BTRanking(...)
 gt.rerank(...) # 'corrupted stats' for seedings
