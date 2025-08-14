@@ -4,7 +4,7 @@ Welcome to the rstt wiki!
 # Coding Notes
 
 * [Standing](https://github.com/Ematrion/rstt/blob/main/notes/standing_notes.py)
-* [Ranking](https://github.com/Ematrion/rstt/blob/main/notes/ranking_notes.py)
+* [Ranking](https://github.com/Ematrion/rstt/wiki/Ranking)
 * [Gaussian Rating]()
 
 # Roadmap
