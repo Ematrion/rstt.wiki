@@ -95,27 +95,41 @@ rerank() a Consensus ranking is a powerful feature of the package and allows to 
 **Standard Behaviour for Competition seedings**
 
 gt = BTRanking(...)
+
 gt.rerank(...) # 'corrupted state'
+
 gt.update() # 'store state' to how it was before the rerank() call
+
 
 **Case 2: Standard Behaviour for time varying strength player**
 
 pop = PlayerTVS(...) # PlayerTVS is an abstract parent class
+
 gt = BTRanking(...)
+
 for p in p:
+
   p.update_level() # potentially gt 'corrupted state'
+
 gt.update() # 'restore state' to reflect the new levels
 
 
 **Case 3: seeding with time varying strength**
 
 pop = PlayerTVS(...) # PlayerTVS is an abstract parent class
+
 gt = BTRanking(...)
+
 gt.rerank(...) # 'corrupted stats' for seedings
+
 ...
+
 for p in p:
+
   p.update_level() # potentially gt 'corrupted state'
+
 ...
+
 gt.update() # 'restore state' to reflect the new levels
 
 
