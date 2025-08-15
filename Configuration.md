@@ -35,7 +35,8 @@ Consistent parameter usage is important. Documenting precisely simulation model 
 
 Currently, there is a config.py file with global variable that aims at these goals. It is a disaster. 
 It supports a valid tunable SPlayer classes, but in an unreadable, almost unmaintainable fashion. 
-It works. The [player doc](https://rstt.readthedocs.io/en/latest/rstt.player.html) shows the default generation of players.
+The [player doc](https://rstt.readthedocs.io/en/latest/rstt.player.html) shows the default generation of players.
+It works, but I do not see my self going deeper with this approach, and do not encourage it.
 
 
 ## Alternatives
