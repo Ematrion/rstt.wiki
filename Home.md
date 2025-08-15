@@ -9,12 +9,13 @@ Welcome to the rstt wiki!
 
 # Roadmap
 
-* [Fuzzyness]()
+* [Data Dump & Load]() 
 * [Configuration]()
-* [Game Mode]()
+* [Rich Player Behaviour]()
+* [Fuzzyness]()
+* [Extends Game Variety Supports]()
 * [Matching Strategies]()
 * [Game & Event Labelization]()
-* [Game Roles]()
 
 # Performances
 
