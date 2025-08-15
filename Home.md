@@ -10,7 +10,7 @@ Welcome to the rstt wiki!
 # Roadmap
 
 * [Data Dump & Load]() 
-* [Configuration]()
+* [Configuration](https://github.com/Ematrion/rstt/wiki/Configuration)
 * [Rich Player Behaviour]()
 * [Fuzzyness]()
 * [Extends Game Variety Supports]()
