@@ -9,18 +9,18 @@ Welcome to the rstt wiki!
 
 # Roadmap
 
-* [Data Dump & Load]() 
+* [Data Dump & Load]
 * [Configuration](https://github.com/Ematrion/rstt/wiki/Configuration)
-* [Rich Player Behaviour]()
-* [Fuzzyness]()
-* [Extends Game Variety Supports]()
-* [Matching Strategies]()
-* [Game & Event Labelization]()
+* [Rich Player Behaviour]
+* [Fuzzyness]
+* [Extends Game Variety Supports]
+* [Matching Strategies]
+* [Game & Event Labelization]
 
 # Performances
 
 
 # Scope Discussion
 
-* [Recommander System]()
+* [Recommander System]
 
