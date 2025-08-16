@@ -22,5 +22,5 @@ Welcome to the rstt wiki!
 
 # Scope Discussion
 
-* [Recommander System]
+* [Recommander System](https://github.com/Ematrion/rstt/wiki/Recommender-System)
 
