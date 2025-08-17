@@ -12,7 +12,7 @@ Welcome to the rstt wiki!
 * [Data Dump & Load](https://github.com/Ematrion/rstt/wiki/Data-Handling)
 * [Configuration](https://github.com/Ematrion/rstt/wiki/Configuration)
 * [Rich Player Behaviour]
-* [Fuzzyness]
+* [Fuzzyness](https://github.com/Ematrion/rstt/wiki/Fuzziness)
 * [Extends Game Variety Supports]
 * [Matching Strategies]
 * [Game & Event Labelization]
