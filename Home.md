@@ -23,4 +23,5 @@ Welcome to the rstt wiki!
 # Scope Discussion
 
 * [Recommander System](https://github.com/Ematrion/rstt/wiki/Recommender-System)
+* [Analytics / Evaluation & Visualization](https://github.com/Ematrion/rstt/wiki/Analysis)
 
