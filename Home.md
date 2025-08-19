@@ -5,7 +5,7 @@ Welcome to the rstt wiki!
 
 * [Standing](https://github.com/Ematrion/rstt/wiki/Standing)
 * [Ranking](https://github.com/Ematrion/rstt/wiki/Ranking)
-* [RatingSystem](https://github.com/Ematrion/rstt/wiki/Gaussian-Rating)
+* [RatingSystem](https://github.com/Ematrion/rstt/wiki/RatingSystem)
 
 # Roadmap
 
