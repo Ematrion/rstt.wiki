@@ -14,7 +14,7 @@ Welcome to the rstt wiki!
 * [Rich Player Behaviour]
 * [Fuzzyness](https://github.com/Ematrion/rstt/wiki/Fuzziness)
 * [Extends Game Variety Supports]
-* [Matching Strategies]
+* [Matching Strategies](https://github.com/Ematrion/rstt/wiki/Matching-for-Scheduler)
 * [Game & Event Labelization]
 
 # Performances
