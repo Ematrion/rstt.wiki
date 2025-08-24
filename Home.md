@@ -6,6 +6,7 @@ Welcome to the rstt wiki!
 * [Standing](https://github.com/Ematrion/rstt/wiki/Standing)
 * [Ranking](https://github.com/Ematrion/rstt/wiki/Ranking)
 * [RatingSystem](https://github.com/Ematrion/rstt/wiki/RatingSystem)
+* [Scheduler](https://github.com/Ematrion/rstt/wiki/Scheduler)
 
 # Roadmap
 
