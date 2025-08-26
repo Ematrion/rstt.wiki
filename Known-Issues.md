@@ -11,6 +11,13 @@ Does not compromise simulation / Easy to Fix / ASAP
 The class accepts a *default* pointing system at instantiation, but does not deal with pointing system in the forward method. The EventScoring.add_event has a *relevance* parameter for this purpose but is not used. 
 
 
+#### EventScoring rate
+
+Does not compromise simulation / Easy to Fix / ASAP
+
+the rate method can raise KeyError when the ranking contains player who doe snot participate in EVERY tracked events.
+The test suits has no test for this case, which is very common. The ATP ranking can be implemented with a SuccessRanking. Because tournaments can be hosted at the same time, there is not a single tennis pro player who participate in every event.  
+
 #### Match getter
 
 Does not compromise simulation / Medium fix / ASAP
