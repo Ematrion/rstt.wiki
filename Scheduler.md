@@ -44,12 +44,12 @@ flowchart LR
         generate["Generates Games"]
         outcomes["Play Games"]
         status["Update Status"]
-        check["Check End Condition"]
+        edit["Check end condition]
 
-        status-->Edit
+        status-->edit
+        edit-->generate
         generate-->outcomes
         outcomes-->status
-        Edit-->generate
     end
     subgraph Trophies["Trophies"]
         direction TB
