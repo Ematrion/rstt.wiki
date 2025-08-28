@@ -42,14 +42,13 @@ flowchart LR
     subgraph Play["play"]
         generate["Generates Games"]
         outcomes["Play Games"]
-        status["Update Status"]
-        edit["Check end condition"]
 
         subgraph Edit["edit"]
-        direction TB
-        update["_update"]
-        condition["_end_of_stage"]
-        update --> condition
+            direction TB
+            update["_update"]
+            
+            condition["_end_of_stage"]
+            update --> condition
         end
 
         condition-->generate
