@@ -46,8 +46,8 @@ flowchart LR
         subgraph Edit["edit"]
             direction TB
             update["_update"]
-            
             condition["_end_of_stage"]
+
             update --> condition
         end
 
