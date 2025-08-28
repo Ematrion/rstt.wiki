@@ -46,9 +46,9 @@ flowchart LR
         status["Update Status"]
         check["Check End Condition"]
 
-        status-->check
+        status-->Edit
         generate-->outcomes
-        outcomes-->Edit
+        outcomes-->status
         Edit-->generate
     end
     subgraph Trophies["Trophies"]
