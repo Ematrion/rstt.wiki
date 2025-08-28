@@ -32,18 +32,25 @@ The run method is the main feature of the class and its implementation follows a
 
 ```mermaid
 flowchart LR
-    subgraph Start["Start"]
+    subgraph Start["start"]
         direction TB
         seedings["Freeze Seedings"]
         initialise["Initialisation"]
         
         seedings-->initialise
     end
-    subgraph Play["Play"]
+    subgraph Play["play"]
         generate["Generates Games"]
         outcomes["Play Games"]
         status["Update Status"]
         edit["Check end condition"]
+
+        subgraph Edit["edit"]
+        direction TB
+        update["_update"]
+        condition["_end_of_stage"]
+        update --> condition
+        end
 
         status-->edit
         edit-->generate
