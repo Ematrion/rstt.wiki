@@ -44,7 +44,7 @@ flowchart LR
         generate["Generates Games"]
         outcomes["Play Games"]
         status["Update Status"]
-        edit["Check end condition]
+        edit["Check end condition"]
 
         status-->edit
         edit-->generate
