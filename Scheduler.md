@@ -63,8 +63,8 @@ flowchart LR
         standing-->collect
     end
 
-    Start-->Play
-    Play-->Trophies
+    initialisation --> generate
+    Edit --> standing
 ```
 
 One user customisation improvement is in tie breaking policies, which would affect the "Generate Games" step. The SwissBracket generate_games method is a prototype for such customisation. The class takes 4 parameters providing function that contribute to the generation of new encounter:
