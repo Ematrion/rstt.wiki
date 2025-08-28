@@ -59,7 +59,7 @@ flowchart LR
     end
     subgraph Trophies["trophies()"]
         direction TB
-        standing["_standing"]
+        standing["_standing()"]
         collect["Tracking"]
 
         standing --> collect
