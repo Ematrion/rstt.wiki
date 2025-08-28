@@ -37,7 +37,7 @@ flowchart LR
         seedings["Freeze Seedings"]
         initialise["_initialise()"]
         
-        seedings-->initialise
+        seedings --> initialise
     end
     subgraph Play["play()"]
         generate["generate_games()"]
@@ -45,22 +45,24 @@ flowchart LR
 
         subgraph Edit["edit(games)"]
             direction TB
+            track["Track Games"]
             update["_update()"]
             condition["_end_of_stage()"]
-
+            
+            track --> update
             update --> condition
         end
 
-        condition-->generate
-        generate-->outcomes
-        outcomes-->update
+        condition --> generate
+        generate --> outcomes
+        outcomes --> track
     end
     subgraph Trophies["trophies"]
         direction TB
         standing["_standing"]
         collect["Tracking"]
 
-        standing-->collect
+        standing --> collect
     end
 
     initialise --> generate
