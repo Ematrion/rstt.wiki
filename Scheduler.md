@@ -63,7 +63,7 @@ flowchart LR
         standing-->collect
     end
 
-    initialisation --> generate
+    initialise --> generate
     Edit --> standing
 ```
 
