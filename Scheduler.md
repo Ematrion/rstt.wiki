@@ -40,7 +40,6 @@ flowchart LR
         seedings-->initialise
     end
     subgraph Play["Play"]
-        direction TB
         generate["Generates Games"]
         outcomes["Play Games"]
         status["Update Status"]
