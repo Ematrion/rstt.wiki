@@ -32,6 +32,7 @@ The run method is the main feature of the class and its implementation follows a
 
 ```mermaid
 flowchart LR
+    direction TB
     subgraph Start["start"]
         direction TB
         seedings["Freeze Seedings"]
