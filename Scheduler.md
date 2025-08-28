@@ -43,14 +43,10 @@ flowchart LR
         direction TB
         generate["Generates Games"]
         outcomes["Play Games"]
-        subgraph Edit["Control Checks"]
-             direction LR
-             status["Update Status"]
-             check["Check End Condition"]
+        status["Update Status"]
+        check["Check End Condition"]
 
-             status-->check
-        end
-
+        status-->check
         generate-->outcomes
         outcomes-->Edit
         Edit-->generate
