@@ -52,15 +52,14 @@ flowchart LR
         update --> condition
         end
 
-        status-->edit
-        edit-->generate
+        condition-->generate
         generate-->outcomes
-        outcomes-->status
+        outcomes-->update
     end
-    subgraph Trophies["Trophies"]
+    subgraph Trophies["trophies"]
         direction TB
-        standing["Build Standing"]
-        collect["Event Tracking"]
+        standing["_standing"]
+        collect["collect\nachievements"]
 
         standing-->collect
     end
