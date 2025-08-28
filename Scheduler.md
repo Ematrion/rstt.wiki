@@ -57,7 +57,7 @@ flowchart LR
         generate --> outcomes
         outcomes --> track
     end
-    subgraph Trophies["trophies"]
+    subgraph Trophies["trophies()"]
         direction TB
         standing["_standing"]
         collect["Tracking"]
