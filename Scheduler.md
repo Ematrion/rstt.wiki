@@ -31,11 +31,11 @@ The run method is the main feature of the class and its implementation follows a
 
 
 ```mermaid
-flowchart TB
+flowchart LR
     subgraph Start["start"]
         direction TB
         seedings["Freeze Seedings"]
-        initialise["Initialisation"]
+        initialise["_initialise"]
         
         seedings-->initialise
     end
@@ -58,7 +58,7 @@ flowchart TB
     subgraph Trophies["trophies"]
         direction TB
         standing["_standing"]
-        collect["collect\nachievements"]
+        collect["collect \n achievements"]
 
         standing-->collect
     end
