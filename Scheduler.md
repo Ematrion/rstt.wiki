@@ -58,7 +58,7 @@ flowchart LR
     subgraph Trophies["trophies"]
         direction TB
         standing["_standing"]
-        collect["collect \n achievements"]
+        collect["Tracking"]
 
         standing-->collect
     end
